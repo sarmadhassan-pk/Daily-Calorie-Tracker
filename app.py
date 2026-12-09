@@ -19,7 +19,7 @@ st.set_page_config(
 )
 
 DATA_FILE = Path("tracker_data.json")
-GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_MODEL = "openai/gpt-oss-120b"
 
 MEAL_TYPES = ["Breakfast", "Lunch", "Dinner", "Snacks"]
 
